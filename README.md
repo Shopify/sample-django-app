@@ -1,3 +1,5 @@
+> **This repository is no longer maintained.** It has been archived and receives no updates or security fixes.
+
 # Sample Django App
 
 A demo app created using Django and ShopifyAPI `v8.4+`.
